@@ -1,0 +1,80 @@
+/* BODY */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ececec, #f9f9f9);
+}
+
+/* NAVBAR */
+.nav {
+    background: #1b5e20;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* HAMBURGER MENU */
+.menu {
+    font-size: 26px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    user-select: none;
+}
+
+.menu:hover {
+    transform: scale(1.1);
+}
+
+/* ACTIVE MENU (turns into X) */
+.menu.active {
+    transform: rotate(90deg);
+}
+
+/* SEARCH BOX */
+.search-box {
+    display: flex;
+    align-items: center;
+
+    background: white;
+    border-radius: 30px;
+
+    padding: 5px 12px;
+
+    width: 0;
+    opacity: 0;
+
+    overflow: hidden;
+
+    transition: all 0.4s ease;
+}
+
+/* OPEN STATE */
+.search-box.active {
+    width: 260px;
+    opacity: 1;
+}
+
+/* INPUT */
+.search-box input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+    padding: 6px;
+}
+
+/* SEARCH ICON */
+.search-box::before {
+    content: "🔍";
+    margin-right: 8px;
+}
+
+/* OPTIONAL: smooth focus effect */
+.search-box input:focus {
+    background: #f2f2f2;
+    border-radius: 20px;
+}
